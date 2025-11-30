@@ -1,0 +1,451 @@
+{
+  "ongs": [
+    {
+      "id": 1,
+      "name": "Ajuda Global",
+      "cnpj": "12.345.678/0001-90",
+      "email": "contato@ajudaglobal.org",
+      "password": "senha123",
+      "phone": "(11) 98765-4321",
+      "description": "Organização dedicada a combater a pobreza e promover educação em comunidades carentes.",
+      "mission": "Transformar vidas através de educação e oportunidades de emprego.",
+      "founded": 2010,
+      "website": "www.ajudaglobal.org",
+      "category": "Educação",
+      "entityType": "ONG",
+      "address": "Rua das Flores, 123 - São Paulo, SP",
+      "image": "ong1.svg",
+      "totalDonations": 135000,
+      "beneficiaries": 5000,
+      "campaigns": [
+        1,
+        2
+      ],
+      "socialLinks": {
+        "facebook": "https://facebook.com/ajudaglobal",
+        "instagram": "https://instagram.com/ajudaglobal",
+        "twitter": "https://twitter.com/ajudaglobal"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Esperança Verde",
+      "cnpj": "98.765.432/0001-12",
+      "email": "info@esperancaverde.org",
+      "password": "senha456",
+      "phone": "(21) 99876-5432",
+      "description": "Dedicada à preservação ambiental e sustentabilidade em regiões florestais.",
+      "mission": "Proteger e restaurar ecossistemas naturais para as gerações futuras.",
+      "founded": 2008,
+      "website": "www.esperancaverde.org",
+      "category": "Meio Ambiente",
+      "entityType": "ONG",
+      "address": "Avenida da Natureza, 456 - Rio de Janeiro, RJ",
+      "image": "ong2.svg",
+      "totalDonations": 89000,
+      "beneficiaries": 3000,
+      "campaigns": [
+        3,
+        4
+      ],
+      "socialLinks": {
+        "facebook": "https://facebook.com/esperancaverde",
+        "instagram": "https://instagram.com/esperancaverde",
+        "twitter": "https://twitter.com/esperancaverde"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Saúde para Todos",
+      "cnpj": "55.555.555/0001-55",
+      "email": "saude@saudepatodos.org",
+      "password": "senha789",
+      "phone": "(31) 98888-7777",
+      "description": "Oferece atendimento médico gratuito e campanhas de prevenção de doenças.",
+      "mission": "Garantir acesso à saúde de qualidade para populações vulneráveis.",
+      "founded": 2015,
+      "website": "www.saudepatodos.org",
+      "category": "Saúde",
+      "entityType": "ONG",
+      "address": "Rua da Saúde, 789 - Belo Horizonte, MG",
+      "image": "ong3.svg",
+      "totalDonations": 156000,
+      "beneficiaries": 8000,
+      "campaigns": [
+        5,
+        6
+      ],
+      "socialLinks": {
+        "facebook": "https://facebook.com/saudepatodos",
+        "instagram": "https://instagram.com/saudepatodos",
+        "twitter": "https://twitter.com/saudepatodos"
+      }
+    },
+    {
+      "id": 4,
+      "name": "ONG GEOVANNA",
+      "cnpj": "03.773.700/0066-52",
+      "email": "onggeovanna@gmail.com",
+      "password": "12345",
+      "phone": "(61) 3317-9992",
+      "description": "ONG da Geovanna",
+      "mission": "Geovanna tem uma ONG",
+      "founded": 2020,
+      "website": "https://www.canva.com/pt_br/",
+      "address": "Rua Professora Gabriela 55",
+      "entityType": "ONG",
+      "category": "Geral",
+      "image": "ong-default.svg",
+      "beneficiaries": 0,
+      "totalDonations": 0,
+      "campaigns": [],
+      "socialLinks": {
+        "facebook": "",
+        "instagram": "",
+        "twitter": ""
+      }
+    }
+  ],
+  "socialProjects": [
+    {
+      "id": 1,
+      "name": "Futuro Brilhante",
+      "cpf": "123.456.789-00",
+      "email": "contato@futurobrilhante.org",
+      "password": "senha321",
+      "phone": "(85) 99999-1111",
+      "description": "Programa de bolsas de estudo e capacitação profissional para jovens em situação de risco.",
+      "mission": "Criar oportunidades de desenvolvimento para a juventude carente.",
+      "founded": 2012,
+      "website": "www.futurobrilhante.org",
+      "category": "Educação",
+      "entityType": "Projeto Social",
+      "address": "Avenida Central, 321 - Fortaleza, CE",
+      "image": "project1.svg",
+      "totalDonations": 198000,
+      "beneficiaries": 4500,
+      "campaigns": [
+        7,
+        8
+      ],
+      "socialLinks": {
+        "facebook": "https://facebook.com/futurobrilhante",
+        "instagram": "https://instagram.com/futurobrilhante",
+        "twitter": "https://twitter.com/futurobrilhante"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Arte e Vida",
+      "cpf": "987.654.321-00",
+      "email": "contato@arteevida.org",
+      "password": "senha654",
+      "phone": "(71) 98888-2222",
+      "description": "Projeto que utiliza arte e cultura como ferramentas de transformação social.",
+      "mission": "Promover inclusão social através da arte e expressão cultural.",
+      "founded": 2018,
+      "website": "www.arteevida.org",
+      "category": "Cultura e Arte",
+      "entityType": "Projeto Social",
+      "address": "Rua das Artes, 567 - Salvador, BA",
+      "image": "project2.svg",
+      "totalDonations": 45000,
+      "beneficiaries": 2000,
+      "campaigns": [
+        9
+      ],
+      "socialLinks": {
+        "facebook": "https://facebook.com/arteevida",
+        "instagram": "https://instagram.com/arteevida",
+        "twitter": "https://twitter.com/arteevida"
+      }
+    },
+    {
+      "id": 3,
+      "name": "PROJETO TESTE",
+      "cpf": "16387138639",
+      "email": "projeto@gmail.com",
+      "password": "1234",
+      "phone": "31983592677",
+      "description": "teste",
+      "mission": "teste",
+      "founded": 1900,
+      "website": "https://epa.com.br/",
+      "address": "Av Afonso pena 2000",
+      "entityType": "Projeto Social",
+      "category": "Geral",
+      "image": "project-default.svg",
+      "beneficiaries": 0,
+      "totalDonations": 0,
+      "campaigns": [],
+      "socialLinks": {
+        "facebook": "",
+        "instagram": "",
+        "twitter": ""
+      }
+    }
+  ],
+  "campaigns": [
+    {
+      "id": 1,
+      "name": "Educação Digital",
+      "entityId": 1,
+      "entityType": "ONG",
+      "description": "Programa de inclusão digital para crianças em comunidades carentes.",
+      "status": "Ativo",
+      "budget": 50000,
+      "spent": 35000,
+      "beneficiaries": 2000,
+      "startDate": "2023-01-15",
+      "endDate": "2024-12-31"
+    },
+    {
+      "id": 2,
+      "name": "Merenda Escolar",
+      "entityId": 1,
+      "entityType": "ONG",
+      "description": "Fornecimento de refeições nutritivas para alunos de escolas públicas.",
+      "status": "Ativo",
+      "budget": 75000,
+      "spent": 60000,
+      "beneficiaries": 3000,
+      "startDate": "2023-03-01",
+      "endDate": "2025-02-28"
+    },
+    {
+      "id": 3,
+      "name": "Reflorestamento Amazônico",
+      "entityId": 2,
+      "entityType": "ONG",
+      "description": "Plantio de 100 mil árvores nativas na região amazônica.",
+      "status": "Em Progresso",
+      "budget": 120000,
+      "spent": 85000,
+      "beneficiaries": 1500,
+      "startDate": "2023-06-01",
+      "endDate": "2025-05-31"
+    },
+    {
+      "id": 4,
+      "name": "Proteção de Espécies",
+      "entityId": 2,
+      "entityType": "ONG",
+      "description": "Programa de conservação de espécies ameaçadas de extinção.",
+      "status": "Ativo",
+      "budget": 90000,
+      "spent": 65000,
+      "beneficiaries": 1500,
+      "startDate": "2023-02-01",
+      "endDate": "2024-12-31"
+    },
+    {
+      "id": 5,
+      "name": "Campanha de Vacinação",
+      "entityId": 3,
+      "entityType": "ONG",
+      "description": "Campanha de vacinação gratuita em áreas periféricas.",
+      "status": "Ativo",
+      "budget": 80000,
+      "spent": 72000,
+      "beneficiaries": 5000,
+      "startDate": "2023-04-01",
+      "endDate": "2025-03-31"
+    },
+    {
+      "id": 6,
+      "name": "Clínica Móvel",
+      "entityId": 3,
+      "entityType": "ONG",
+      "description": "Atendimento médico móvel em regiões remotas.",
+      "status": "Ativo",
+      "budget": 76000,
+      "spent": 54000,
+      "beneficiaries": 3000,
+      "startDate": "2023-05-15",
+      "endDate": "2025-04-30"
+    },
+    {
+      "id": 7,
+      "name": "Bolsas de Estudo",
+      "entityId": 1,
+      "entityType": "Projeto Social",
+      "description": "Programa de bolsas para ensino superior e técnico.",
+      "status": "Ativo",
+      "budget": 60000,
+      "spent": 48000,
+      "beneficiaries": 2000,
+      "startDate": "2023-08-01",
+      "endDate": "2025-07-31"
+    },
+    {
+      "id": 8,
+      "name": "Capacitação Profissional",
+      "entityId": 1,
+      "entityType": "Projeto Social",
+      "description": "Cursos de qualificação profissional em áreas de alta demanda.",
+      "status": "Ativo",
+      "budget": 38000,
+      "spent": 28000,
+      "beneficiaries": 2500,
+      "startDate": "2023-09-01",
+      "endDate": "2025-08-31"
+    },
+    {
+      "id": 9,
+      "name": "Oficinas de Arte",
+      "entityId": 2,
+      "entityType": "Projeto Social",
+      "description": "Oficinas gratuitas de pintura, música e teatro para jovens.",
+      "status": "Ativo",
+      "budget": 25000,
+      "spent": 18000,
+      "beneficiaries": 800,
+      "startDate": "2024-01-10",
+      "endDate": "2025-12-31"
+    }
+  ],
+  "donors": [
+    {
+      "id": 1,
+      "type": "CPF",
+      "name": "João Silva",
+      "cpf": "123.456.789-00",
+      "email": "joao@email.com",
+      "password": "senha123",
+      "phone": "(11) 98765-4321",
+      "address": "Rua A, 100 - São Paulo, SP",
+      "totalDonated": 5000,
+      "donations": [
+        1,
+        2
+      ],
+      "createdAt": "2023-01-15"
+    },
+    {
+      "id": 2,
+      "type": "CNPJ",
+      "name": "Empresa Tech Solutions",
+      "cnpj": "12.345.678/0001-99",
+      "email": "contato@techsolutions.com",
+      "password": "empresa123",
+      "phone": "(11) 3456-7890",
+      "address": "Avenida B, 200 - São Paulo, SP",
+      "totalDonated": 15000,
+      "donations": [
+        3,
+        4
+      ],
+      "createdAt": "2023-02-20"
+    },
+    {
+      "id": 3,
+      "type": "CPF",
+      "name": "Maria Santos",
+      "cpf": "987.654.321-00",
+      "email": "maria@email.com",
+      "password": "maria456",
+      "phone": "(21) 99876-5432",
+      "address": "Rua C, 300 - Rio de Janeiro, RJ",
+      "totalDonated": 3500,
+      "donations": [
+        5
+      ],
+      "createdAt": "2023-03-10"
+    },
+    {
+      "id": 4,
+      "type": "CPF",
+      "name": "Doador Teste",
+      "cpf": "16387138639",
+      "email": "doador@gmail.com",
+      "password": "1234",
+      "phone": "31983592677",
+      "address": "rua hero 4",
+      "totalDonated": 10000,
+      "donations": [
+        6
+      ],
+      "createdAt": "2025-11-30"
+    },
+    {
+      "id": 5,
+      "type": "CNPJ",
+      "name": "Supermecado BH",
+      "cnpj": "04.641.376/0001-36",
+      "email": "bh@gmail.com",
+      "password": "1234",
+      "phone": "(31) 4040-4824",
+      "address": "Av. Cristiano Machado 2000",
+      "totalDonated": 100000,
+      "donations": [
+        7
+      ],
+      "createdAt": "2025-11-30"
+    }
+  ],
+  "donations": [
+    {
+      "id": 1,
+      "donorId": 1,
+      "entityId": 1,
+      "entityType": "ONG",
+      "amount": 2500,
+      "date": "2024-01-15",
+      "message": "Ótimo trabalho com a educação!"
+    },
+    {
+      "id": 2,
+      "donorId": 1,
+      "entityId": 2,
+      "entityType": "ONG",
+      "amount": 2500,
+      "date": "2024-02-20",
+      "message": "Preservar a natureza é essencial."
+    },
+    {
+      "id": 3,
+      "donorId": 2,
+      "entityId": 3,
+      "entityType": "ONG",
+      "amount": 10000,
+      "date": "2024-03-05",
+      "message": "Saúde é direito de todos."
+    },
+    {
+      "id": 4,
+      "donorId": 2,
+      "entityId": 1,
+      "entityType": "Projeto Social",
+      "amount": 5000,
+      "date": "2024-04-10",
+      "message": "Investir em jovens é investir no futuro."
+    },
+    {
+      "id": 5,
+      "donorId": 3,
+      "entityId": 1,
+      "entityType": "ONG",
+      "amount": 3500,
+      "date": "2024-05-15",
+      "message": "Educação muda vidas."
+    },
+    {
+      "id": 6,
+      "donorId": 4,
+      "entityId": 1,
+      "entityType": "ONG",
+      "amount": 10000,
+      "date": "2025-11-30",
+      "message": ""
+    },
+    {
+      "id": 7,
+      "donorId": 5,
+      "entityId": 1,
+      "entityType": "Projeto Social",
+      "amount": 100000,
+      "date": "2025-11-30",
+      "message": ""
+    }
+  ]
+}

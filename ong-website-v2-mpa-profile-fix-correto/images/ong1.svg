@@ -1,0 +1,30 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#357abd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#grad1)"/>
+  
+  <!-- Livro -->
+  <rect x="60" y="50" width="80" height="100" rx="5" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="2"/>
+  <line x1="100" y1="50" x2="100" y2="150" stroke="white" stroke-width="2"/>
+  
+  <!-- Páginas -->
+  <line x1="70" y1="70" x2="90" y2="70" stroke="white" stroke-width="1.5"/>
+  <line x1="70" y1="85" x2="90" y2="85" stroke="white" stroke-width="1.5"/>
+  <line x1="70" y1="100" x2="90" y2="100" stroke="white" stroke-width="1.5"/>
+  <line x1="70" y1="115" x2="90" y2="115" stroke="white" stroke-width="1.5"/>
+  <line x1="70" y1="130" x2="90" y2="130" stroke="white" stroke-width="1.5"/>
+  
+  <line x1="110" y1="70" x2="130" y2="70" stroke="white" stroke-width="1.5"/>
+  <line x1="110" y1="85" x2="130" y2="85" stroke="white" stroke-width="1.5"/>
+  <line x1="110" y1="100" x2="130" y2="100" stroke="white" stroke-width="1.5"/>
+  <line x1="110" y1="115" x2="130" y2="115" stroke="white" stroke-width="1.5"/>
+  <line x1="110" y1="130" x2="130" y2="130" stroke="white" stroke-width="1.5"/>
+  
+  <!-- Coração -->
+  <path d="M 100 160 Q 85 175 75 175 Q 65 175 65 165 Q 65 155 100 140 Q 135 155 135 165 Q 135 175 125 175 Q 115 175 100 160 Z" fill="white"/>
+</svg>
+

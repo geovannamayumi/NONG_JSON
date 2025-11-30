@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil da ONG - NONG</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- HEADER/NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <div class="heart-logo">♡</div>
+                    NONG
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                <i class="fas fa-info-circle"></i> Sobre
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="ongs.html">
+                                <i class="fas fa-handshake"></i> ONGs e Projetos Sociais
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="transparency.html">
+                                <i class="fas fa-chart-pie"></i> Transparência
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">
+                                <i class="fas fa-envelope"></i> Contato
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="user-menu ms-3">
+                        <div id="userMenuLogged" class="d-none">
+                            <div class="dropdown">
+                                <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                    <i class="fas fa-user-circle"></i> <span id="userNameMenu">Usuário</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="profile.html">
+                                        <i class="fas fa-user"></i> Meu Perfil
+                                    </a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#" onclick="app.logout(); return false;">
+                                        <i class="fas fa-sign-out-alt"></i> Sair
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div id="userMenuNotLogged">
+                            <a href="login.html" class="btn btn-light btn-sm me-2">
+                                <i class="fas fa-sign-in-alt"></i> Login
+                            </a>
+                            <a href="register.html" class="btn btn-success btn-sm">
+                                <i class="fas fa-user-plus"></i> Cadastro
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- ONG PROFILE PAGE -->
+            <div id="ong-profile-page" class="page active">
+                <div class="container py-5">
+                    <div id="ongProfileContent">
+                        <!-- Conteúdo do perfil da ONG será renderizado pelo JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h5>NONG</h5>
+                        <p>Conectando corações e causas. Transforme vidas com sua doação.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Links Rápidos</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">Sobre</a></li>
+                            <li><a href="index.html">ONGs</a></li>
+                            <li><a href="transparency.html">Transparência</a></li>
+                            <li><a href="contact.html">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Contato</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-envelope"></i> contato@nong.org</li>
+                            <li><i class="fas fa-phone"></i> (11) 99999-9999</li>
+                            <li><i class="fas fa-map-marker-alt"></i> São Paulo, SP</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <p>&copy; 2024 NONG. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modals -->
+    <!-- Donation Modal -->
+    <div class="modal fade" id="donationModal" tabindex="-1" aria-labelledby="donationModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="donationModalLabel">Doar para <span id="ongNameModal"></span></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="donationForm">
+                        <input type="hidden" id="ongIdInput" name="ongId">
+                        <div class="mb-3">
+                            <label for="amountInput" class="form-label">Valor da Doação (R$)</label>
+                            <input type="number" class="form-control" id="amountInput" name="amount" min="1" step="0.01" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="messageInput" class="form-label">Mensagem (Opcional)</label>
+                            <textarea class="form-control" id="messageInput" name="message" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Confirmar Doação</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/app.js"></script>
+    <script>
+        // Inicializa a aplicação e renderiza o conteúdo da página Perfil da ONG
+        document.addEventListener('DOMContentLoaded', async () => {
+            window.app = new NONGApp();
+            await app.init(); // Garante que os dados estejam carregados
+            app.renderONGProfile();
+        });
+    </script>
+</body>
+</html>

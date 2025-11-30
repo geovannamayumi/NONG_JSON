@@ -1,0 +1,33 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffc107;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9800;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#grad4)"/>
+  
+  <!-- Lâmpada -->
+  <!-- Bulbo -->
+  <circle cx="100" cy="85" r="30" fill="rgba(255,255,255,0.9)"/>
+  
+  <!-- Base da lâmpada -->
+  <rect x="85" y="110" width="30" height="8" fill="rgba(139,69,19,0.8)"/>
+  
+  <!-- Rosca -->
+  <rect x="88" y="118" width="24" height="4" fill="rgba(139,69,19,0.8)"/>
+  <rect x="88" y="123" width="24" height="4" fill="rgba(139,69,19,0.8)"/>
+  <rect x="88" y="128" width="24" height="4" fill="rgba(139,69,19,0.8)"/>
+  
+  <!-- Luz -->
+  <circle cx="100" cy="85" r="35" fill="none" stroke="white" stroke-width="2" opacity="0.6"/>
+  <circle cx="100" cy="85" r="42" fill="none" stroke="white" stroke-width="1.5" opacity="0.3"/>
+  
+  <!-- Raios de luz -->
+  <line x1="100" y1="30" x2="100" y2="15" stroke="white" stroke-width="2" opacity="0.7"/>
+  <line x1="135" y1="50" x2="145" y2="40" stroke="white" stroke-width="2" opacity="0.7"/>
+  <line x1="155" y1="85" x2="170" y2="85" stroke="white" stroke-width="2" opacity="0.7"/>
+  <line x1="65" y1="85" x2="50" y2="85" stroke="white" stroke-width="2" opacity="0.7"/>
+  <line x1="65" y1="50" x2="55" y2="40" stroke="white" stroke-width="2" opacity="0.7"/>
+</svg>
+

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparência - NONG</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- HEADER/NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <div class="heart-logo">♡</div>
+                    NONG
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                <i class="fas fa-info-circle"></i> Sobre
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="ongs.html">
+                                <i class="fas fa-handshake"></i> ONGs e Projetos Sociais
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="transparency.html">
+                                <i class="fas fa-chart-pie"></i> Transparência
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">
+                                <i class="fas fa-envelope"></i> Contato
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="user-menu ms-3">
+                        <div id="userMenuLogged" class="d-none">
+                            <div class="dropdown">
+                                <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                    <i class="fas fa-user-circle"></i> <span id="userNameMenu">Usuário</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="profile.html">
+                                        <i class="fas fa-user"></i> Meu Perfil
+                                    </a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#" onclick="app.logout(); return false;">
+                                        <i class="fas fa-sign-out-alt"></i> Sair
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div id="userMenuNotLogged">
+                            <a href="login.html" class="btn btn-light btn-sm me-2">
+                                <i class="fas fa-sign-in-alt"></i> Login
+                            </a>
+                            <a href="register.html" class="btn btn-success btn-sm">
+                                <i class="fas fa-user-plus"></i> Cadastro
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <div id="transparency-page" class="page active">
+                <div class="container py-5">
+                    <h1 class="mb-4"><i class="fas fa-chart-pie"></i> Transparência</h1>
+                    
+                    <div class="row mb-4">
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-value" id="transONGs">0</div>
+                                <div class="stat-label">ONGs Cadastradas</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-value" id="transDonors">0</div>
+                                <div class="stat-label">Doadores Ativos</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-value" id="transDonations">0</div>
+                                <div class="stat-label">Doações Realizadas</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-value" id="transTotal">R$ 0</div>
+                                <div class="stat-label">Total Arrecadado</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h3>Distribuição de Doações por ONG</h3>
+                        <div id="donationsByONG"></div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h3>Últimas Doações</h3>
+                        <div class="table-responsive">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Data</th>
+                                        <th>Doador</th>
+                                        <th>ONG</th>
+                                        <th>Valor</th>
+                                        <th>Mensagem</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="donationsTable"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer mt-5">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h5><i class="fas fa-heart"></i> NONG</h5>
+                        <p>Plataforma de doações para ONGs que transformam vidas e comunidades.</p>
+                        <div>
+                            <a href="#" class="me-2"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h5>Links Rápidos</h5>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">Sobre</a></li>
+                            <li><a href="ongs.html">ONGs</a></li>
+                            <li><a href="transparency.html">Transparência</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h5>Suporte</h5>
+                        <ul>
+                            <li><a href="contact.html">Contato</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Política de Privacidade</a></li>
+                            <li><a href="#">Termos de Uso</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h5>Contato</h5>
+                        <p>Email: contato@nong.org<br>Telefone: (11) 98765-4321<br>Endereço: Rua das Flores, 123 - São Paulo, SP</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 NONG - Todos os direitos reservados. | Desenvolvido com <i class="fas fa-heart text-danger"></i> para o bem social.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Donation Modal -->
+    <div class="modal fade" id="donationModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-heart"></i> Fazer Doação</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="donationAlert"></div>
+                    <form id="donationForm">
+                        <div class="form-group">
+                            <label class="form-label">ONG</label>
+                            <input type="text" class="form-control" id="donationONGName" readonly>
+                            <input type="hidden" id="donationONGId">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Valor (R$)</label>
+                            <input type="number" class="form-control" id="donationAmount" min="1" step="0.01" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Forma de Pagamento</label>
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="paymentMethod" id="paymentPIX" value="PIX" checked>
+                                        <label class="form-check-label" for="paymentPIX">
+                                            <i class="fas fa-qrcode"></i> PIX
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="paymentMethod" id="paymentCard" value="Cartão">
+                                        <label class="form-check-label" for="paymentCard">
+                                            <i class="fas fa-credit-card"></i> Cartão
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Mensagem (opcional)</label>
+                            <textarea class="form-control" id="donationMessage" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-heart"></i> Confirmar Doação
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>
